@@ -114,13 +114,6 @@
    "name": "1f59393d72ae05bb",
    "path": "game_common.s21diff",
    "from": "1f59393d72ae05bb"
-  },
-  {
-   "file": "data.rpf",
-   "name": "aa7997c3187b98b9",
-   "ty": 11,
-   "path": "dials.s21diff",
-   "from": "aa7997c3187b98b9"
   }
  ],
  "register": "conste.s21reg",
@@ -138,5 +131,6 @@
    "path": "conste.s21tints"
   }
  ],
- "patches": []
+ "patches": [],
+ "live_dials": "yes"
 }
